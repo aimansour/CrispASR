@@ -1,3 +1,10 @@
+### Cohere v2 word timestamps on short chunks
+
+- `fix/cohere-v2-ctc-short-chunks` (2026-12-18) splits CTC frames only when
+  labels and repeats need more steps. Nano Q8_0 on CPU recovered word times
+  on four sped-up versions of `samples/paraformer_zh.wav` in both timestamp
+  modes. All 38 successful control runs kept identical times.
+
 ### MT-Sidon multi-speaker separation (#675)
 
 - Claimed 2026-12-14 in `feat/mt-sidon-675`: `--separate --backend mtsidon`,
